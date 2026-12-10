@@ -1,0 +1,12 @@
+Item,Quantity,Price,Link,Notes
+ESP32-C3 SuperMini,2,1.2,https://ar.aliexpress.com/item/1005007479144456.html,Microcontroller with wifi
+GY-521 (MPU-6050) gyro,1,2.5,https://ar.aliexpress.com/item/1005005682188615.html,Tiny gyrosphere for stabilisation
+DRV8833 motor driver,1,1.1,https://ar.aliexpress.com/item/1005009050098567.html,Driver to make the motor work
+1.7 g micro servo,2,3.8,https://ar.aliexpress.com/item/1005004501062257.html,Servo for steering
+6x12mm coreless motor (5-pack),1,3.54,https://ar.aliexpress.com/item/1005009337898595.html,Main propellant
+0.3M 7T plastic pinion gear,1,3.75,https://ar.aliexpress.com/item/1005009132579770.html,Gears for added torque. Must be 0.3M 7T
+1S 300mAh 3.7V 20C LiPo (JST-PH2.0),2,8,https://www.fruugosaudiarabia.com/37v-300mah-lithium-battery-replacement-20c-702030-lithium-polymer-ion-battery-with-ph20-plug-for-drone/p-559407178-886226049,Battery (300mAh to keep it stable)
+TP4056 USB-C LiPo charger with protection,1,1.2,https://ar.aliexpress.com/item/1005013233091809.html,USB C charger
+MT3608 boost converter (2A adjustable),1,4.5,https://www.amazon.sa/dp/B07NVQKGMS,Controllable boost controller
+Soldering iron kit 60W 220V (includes solder wire; stand; sponge; tips),1,7,https://ar.aliexpress.com/item/1005009029517272.html,Soldering kit
+Total,,36.59,,
